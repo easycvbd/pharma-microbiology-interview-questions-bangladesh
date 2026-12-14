@@ -1,52 +1,40 @@
-# 🔬 Pharma Microbiology Interview Questions Bangladesh — Easy CV BD | ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ প্রশ্ন
+# Pharma Microbiology Interview Questions Bangladesh — ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+মাইক্রোবায়োলজি ল্যাব ও QC পদের ভাইভায় **sterility test, BET, aseptic technique** আর **culture media ও environmental monitoring** থেকে প্রশ্ন আসেই। এই পেজে **microbiology lab viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Pharma microbiology interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for microbiology lab and QC jobs.
+👉 **[লাইভ pharma microbiology প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/pharma-microbiology-lab-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — মাইক্রোবায়োলজি ল্যাব ও QC চাকরির নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. What is sterility test and BET?
+3. What is aseptic technique?
+4. How do you prepare culture media?
+5. What is environmental monitoring?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live pharma microbiology questions / লাইভ ফার্মা মাইক্রোবায়োলজি প্রশ্ন | https://easycvbd.com/interview-question-generator/pharma-microbiology-lab-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **Sterility ও BET** — জীবাণুমুক্ততা পরীক্ষা ও bacterial endotoxin test-এর ধারণা
+- **Aseptic technique** — দূষণ এড়িয়ে নমুনা নেওয়া ও ল্যাবে কাজের নিয়ম
+- **Culture media** — media তৈরি, sterilization ও growth promotion test
+- **Environmental monitoring** — বায়ু, পৃষ্ঠ ও কর্মীর পোশাকের জীবাণু পর্যবেক্ষণ
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | What is sterility test and BET? | স্টেরিলিটি টেস্ট ও BET কী? |
-| 3 | What is aseptic technique? | অ্যাসেপটিক টেকনিক কী? |
-| 4 | How do you prepare culture media? | কালচার মিডিয়া কীভাবে তৈরি করেন? |
-| 5 | What is environmental monitoring? | এনভায়রনমেন্টাল মনিটরিং কী? |
+- Sterility, BET, media ও GMP-র মৌলিক বিষয় ঝালাই করুন
+- ল্যাব কাজ ধাপে ধাপে ব্যাখ্যা করুন
+- ফরমাল পোশাকে আগে পৌঁছান, ভদ্রভাবে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise sterility, BET, media and GMP basics | স্টেরিলিটি, BET, মিডিয়া ও GMP মৌলিক বিষয় ঝালাই করুন |
-| Explain lab work step by step | ল্যাব কাজ ধাপে ধাপে ব্যাখ্যা করুন |
-| Formal dress, arrive early, be polite | ফরমাল পোশাক, আগে পৌঁছান, ভদ্র হোন |
-| Answer short, clear and confident | সংক্ষেপে, পরিষ্কার ও আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ pharma microbiology category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`pharma microbiology interview bangladesh` · `microbiology viva bd` · `ফার্মা মাইক্রোবায়োলজি ইন্টারভিউ` · `মাইক্রোবায়োলজি ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| Fresher friendly? | ফ্রেশারদের জন্য? | ✅ Yes, sample + tips. / হ্যাঁ, নমুনা + টিপস। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — pharma microbiology interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
